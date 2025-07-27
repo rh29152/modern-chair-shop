@@ -1,0 +1,128 @@
+
+/*
+SPACING SYSTEM (px)
+2 / 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
+
+FONT SIZE SYSTEM (px)
+10 / 12 / 14 / 16 / 18 / 20 / 24 / 30 / 36 / 44 / 52 / 62 / 74 / 86 / 98
+*/
+
+
+/* global reset  */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ------------------------ */
+/* GENERAL STYLES */
+/* ------------------------ */
+
+/* body styling  */
+body {
+    font-family:sans-serif;
+}
+
+/* container styling  */
+.container {
+    width: 960px;
+    margin: 0 auto;
+}
+
+.grid-3-col {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 100px;
+}
+
+/* ------------------------ */
+/* COMPONENT STYLES */
+/* ------------------------ */
+
+/* main-header styling */
+.main-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+
+    margin: 50px 0;
+}
+
+.main-header__img {
+    width: 100%;
+    height: auto;
+}
+
+.main-header__heading {
+    margin-bottom: 24px;    
+}
+
+.main-header__text {
+    margin-bottom: 24px;
+}
+
+/* feature section styling */
+.chair-features__card-title {
+    margin-bottom: 30px;
+}
+
+
+/* testimonial section styling */
+
+.testimonial {
+    margin: 50px 0;
+}
+
+.chair-features__heading {
+    margin-bottom: 50px;
+}
+
+.testimonial__img {
+    width: 100%;
+    height: auto;
+}
+
+.testimonial__box {
+    grid-column: 2/-1;
+    align-self: center;
+}
+
+/* best selling chairs section styling */
+
+.chairs__heading {
+    margin-bottom: 50px;
+}
+
+.chair__img {
+    width: 100%;
+    height: auto;
+}
+
+.chair__box-heading {
+    margin: 30px 0;
+}
+
+.chair__details {
+    list-style: none;
+    margin-bottom: 24px;
+}
+
+.chair__detail-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.chair__price {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 80px;
+}
+
+/* footer styling  */
+.footer {
+    margin-bottom: 20px;
+}
