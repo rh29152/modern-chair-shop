@@ -27,6 +27,7 @@ body {
     font-family: 'inter', sans-serif;
     font-weight: 450;
     color: #343a40;
+    border-top: 8px solid #087f5b;
     border-bottom: 8px solid #087f5b;
 }
 
