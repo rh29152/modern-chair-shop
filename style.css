@@ -40,7 +40,7 @@ body {
 .grid-3-col {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    column-gap: 100px;
+    column-gap: 80px;
 }
 
 
@@ -84,7 +84,6 @@ body {
     grid-template-columns: 1fr 1fr;
     align-items: center;
     gap: 60px;
-
     margin: 50px 0;
 }
 
@@ -98,6 +97,8 @@ body {
     font-size: 44px;
     line-height: 1.1;
     letter-spacing: -1px;
+     /* text shadow  */
+    /* text-shadow: 20px 20px 20px rgb(0,0,0,0.5); */
 }
 
 .main-header__text {
@@ -164,10 +165,17 @@ body {
 
 /* best selling chairs section styling */
 
+.chair {
+    box-shadow: 0 20px 30px 0 rgba(0, 0, 0, 0.1);
+    
+}
 .chairs__heading {
     margin-bottom: 50px;
 }
 
+.chair__box {
+    padding: 20px;
+}
 .chair__img {
     width: 100%;
     height: auto;
@@ -193,7 +201,6 @@ body {
 .chair__price {
     display: flex;
     justify-content: space-between;
-    margin-bottom: 80px;
     font-size: 20px;
 }
 
@@ -205,7 +212,7 @@ body {
 
 /* footer styling  */
 .footer {
-    margin-bottom: 20px;
+    margin: 30px 0;
     font-size: 14px;
     color: #495057;
 }
