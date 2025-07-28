@@ -57,6 +57,7 @@ body {
     text-transform: uppercase;
     color: #fff;
     display: inline-block;
+    border-radius: 100px;
 }
 
 .btn:hover,
@@ -74,6 +75,13 @@ body {
     padding: 8px 12px;
 }
 
+.img {
+    border-radius: 12px;
+    width: 100%;
+    height: auto;
+
+}
+
 /* ------------------------ */
 /* COMPONENT STYLES */
 /* ------------------------ */
@@ -87,10 +95,6 @@ body {
     margin: 50px 0;
 }
 
-.main-header__img {
-    width: 100%;
-    height: auto;
-}
 
 .main-header__heading {
     margin-bottom: 24px;
@@ -138,13 +142,10 @@ body {
     margin: 50px 0;
     background-color: #087f5b;
     padding: 20px;
-    color: #fff
+    color: #fff;
+    border-radius: 12px;
 }
 
-.testimonial__img {
-    width: 100%;
-    height: auto;
-}
 
 .testimonial__box {
     grid-column: 2/-1;
@@ -176,9 +177,10 @@ body {
 .chair__box {
     padding: 20px;
 }
+
 .chair__img {
-    width: 100%;
-    height: auto;
+   border-bottom-left-radius: 0;
+   border-bottom-right-radius: 0;
 }
 
 .chair__box-heading {
