@@ -21,7 +21,8 @@ FONT SIZE SYSTEM (px)
 
 /* body styling  */
 body {
-    font-family:sans-serif;
+    font-family: 'inter', sans-serif;
+    font-weight:450;
 }
 
 /* container styling  */
@@ -56,27 +57,43 @@ body {
 }
 
 .main-header__heading {
-    margin-bottom: 24px;    
+    margin-bottom: 24px;
+    font-size: 44px;
+    line-height: 1.1;
+    letter-spacing: -1px;
 }
 
 .main-header__text {
     margin-bottom: 24px;
+    line-height: 1.7;
+    font-size: 18px;
 }
 
 /* feature section styling */
-.chair-features__card-title {
-    margin-bottom: 30px;
+
+.chair-features__heading {
+    margin-bottom: 50px;
+    font-size: 36px;
+    line-height: 1.2;
+    letter-spacing: -1px;
 }
 
+.chair-features__card-title {
+    margin-bottom: 30px;
+    font-size: 24px;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+}
+
+.chair-features__card-text {
+    line-height: 1.7;
+    font-size: 18px;
+}
 
 /* testimonial section styling */
 
 .testimonial {
     margin: 50px 0;
-}
-
-.chair-features__heading {
-    margin-bottom: 50px;
 }
 
 .testimonial__img {
@@ -89,10 +106,24 @@ body {
     align-self: center;
 }
 
+.testimonial__box-heading {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.testimonial__box-text {
+    font-style: italic;
+    line-height: 1.7;
+    font-size: 18px;
+}
+
 /* best selling chairs section styling */
 
 .chairs__heading {
     margin-bottom: 50px;
+    font-size: 36px;
+    line-height: 1.2;
+    letter-spacing: -1px;
 }
 
 .chair__img {
@@ -102,6 +133,7 @@ body {
 
 .chair__box-heading {
     margin: 30px 0;
+    font-size: 24px;
 }
 
 .chair__details {
@@ -120,9 +152,11 @@ body {
     display: flex;
     justify-content: space-between;
     margin-bottom: 80px;
+    font-size: 20px;
 }
 
 /* footer styling  */
 .footer {
     margin-bottom: 20px;
+    font-size: 14px;
 }
