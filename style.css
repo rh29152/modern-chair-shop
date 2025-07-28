@@ -37,6 +37,17 @@ body {
     column-gap: 100px;
 }
 
+
+.h2-heading {
+   font-size: 36px;
+   line-height: 1.2;
+   letter-spacing: -1px;
+}
+
+btn {
+    
+}
+
 /* ------------------------ */
 /* COMPONENT STYLES */
 /* ------------------------ */
@@ -73,9 +84,6 @@ body {
 
 .chair-features__heading {
     margin-bottom: 50px;
-    font-size: 36px;
-    line-height: 1.2;
-    letter-spacing: -1px;
 }
 
 .chair-features__card-title {
@@ -121,9 +129,6 @@ body {
 
 .chairs__heading {
     margin-bottom: 50px;
-    font-size: 36px;
-    line-height: 1.2;
-    letter-spacing: -1px;
 }
 
 .chair__img {
