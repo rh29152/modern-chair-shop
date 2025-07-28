@@ -8,6 +8,10 @@ FONT SIZE SYSTEM (px)
 */
 
 
+/* color system */
+/* main color: #087f5b */
+/* grey color: #343a40 */
+
 /* global reset  */
 * {
     margin: 0;
@@ -23,6 +27,8 @@ FONT SIZE SYSTEM (px)
 body {
     font-family: 'inter', sans-serif;
     font-weight:450;
+    color: #343a40;
+    border-bottom: 8px solid #087f5b;
 }
 
 /* container styling  */
@@ -44,10 +50,27 @@ body {
    letter-spacing: -1px;
 }
 
-btn {
-    
+.btn:link,.btn:visited{
+    background-color: #087f5b;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #fff;
+    display: inline-block;
 }
 
+.btn:hover,.btn:active {
+    background-color: #0ca678;
+}
+
+.btn--big {
+  font-size: 24px;
+  padding: 16px 32px;
+}
+
+.btn--small {
+  font-size: 14px;
+  padding: 8px 12px;
+}
 /* ------------------------ */
 /* COMPONENT STYLES */
 /* ------------------------ */
@@ -102,6 +125,9 @@ btn {
 
 .testimonial {
     margin: 50px 0;
+    background-color: #087f5b;
+    padding: 20px;
+    color: #fff
 }
 
 .testimonial__img {
@@ -123,6 +149,7 @@ btn {
     font-style: italic;
     line-height: 1.7;
     font-size: 18px;
+    margin-bottom: 20px;
 }
 
 /* best selling chairs section styling */
@@ -164,4 +191,5 @@ btn {
 .footer {
     margin-bottom: 20px;
     font-size: 14px;
+    color:#495057;
 }
