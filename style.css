@@ -92,12 +92,12 @@ body {
     grid-template-columns: 1fr 1fr;
     align-items: center;
     gap: 60px;
-    margin: 50px 0;
+    margin: 96px 0;
 }
 
 
 .main-header__heading {
-    margin-bottom: 24px;
+    margin-bottom: 32px;
     font-size: 44px;
     line-height: 1.1;
     letter-spacing: -1px;
@@ -114,11 +114,11 @@ body {
 /* feature section styling */
 
 .chair-features__heading {
-    margin-bottom: 50px;
+    margin-bottom: 48px;
 }
 
 .chair-features__card-title {
-    margin-bottom: 30px;
+    margin-bottom: 16px;
     font-size: 24px;
     line-height: 1.2;
     letter-spacing: -0.5px;
@@ -133,7 +133,7 @@ body {
     stroke: #087f5b;
     width: 32px;
     height: 32px;
-    margin-bottom: 16px;
+    margin-bottom: 24px;
 }
 
 /* testimonial section styling */
@@ -171,7 +171,7 @@ body {
     
 }
 .chairs__heading {
-    margin-bottom: 50px;
+    margin-bottom: 48px;
 }
 
 .chair__box {
@@ -214,7 +214,7 @@ body {
 
 /* footer styling  */
 .footer {
-    margin: 30px 0;
+    margin: 32px 0;
     font-size: 14px;
     color: #495057;
 }
