@@ -82,6 +82,11 @@ body {
 
 }
 
+
+.spacing {
+  margin-bottom: 96px;
+}
+
 /* ------------------------ */
 /* COMPONENT STYLES */
 /* ------------------------ */
@@ -92,7 +97,7 @@ body {
     grid-template-columns: 1fr 1fr;
     align-items: center;
     gap: 60px;
-    margin: 96px 0;
+    margin-top: 64px;
 }
 
 
@@ -139,7 +144,6 @@ body {
 /* testimonial section styling */
 
 .testimonial {
-    margin: 50px 0;
     background-color: #087f5b;
     padding: 20px;
     color: #fff;
@@ -153,7 +157,7 @@ body {
 }
 
 .testimonial__box-heading {
-    margin-bottom: 20px;
+    margin-bottom: 24px;
     font-size: 24px;
 }
 
@@ -161,21 +165,27 @@ body {
     font-style: italic;
     line-height: 1.7;
     font-size: 18px;
-    margin-bottom: 20px;
+    margin-bottom: 16px;
+    color: #c3fae8;
 }
 
+.testimonial__box-author {
+    color:#e6fcf5;
+}
 /* best selling chairs section styling */
 
 .chair {
     box-shadow: 0 20px 30px 0 rgba(0, 0, 0, 0.1);
     
 }
+
 .chairs__heading {
     margin-bottom: 48px;
 }
 
 .chair__box {
-    padding: 20px;
+    padding: 32px;
+    padding-top: 0;
 }
 
 .chair__img {
@@ -184,26 +194,27 @@ body {
 }
 
 .chair__box-heading {
-    margin: 30px 0;
+    margin: 24px 0;
     font-size: 24px;
 }
 
 .chair__details {
     list-style: none;
-    margin-bottom: 24px;
+    margin-bottom: 48px;
 }
 
 .chair__detail-item {
     display: flex;
     align-items: center;
     gap: 12px;
-    margin-bottom: 24px;
+    margin-bottom: 16px;
 }
 
 .chair__price {
     display: flex;
     justify-content: space-between;
     font-size: 20px;
+    align-items: center;
 }
 
 .chair-icon {
